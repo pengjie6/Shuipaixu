@@ -1,0 +1,50 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# IDE / generated project files
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity crash / system files
+sysinfo.txt
+*.stackdump
+crashlytics-build.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# WorkBuddy local data
+.workbuddy/
+
+# Local backup folders (not source)
+_backup_*/
+
+# Builds output
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Streaming assets temp
+Assets/AssetStoreTools*
