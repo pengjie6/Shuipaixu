@@ -154,8 +154,11 @@ public class Holder : MonoBehaviour
 
         _liquidLine.transform.position = sidePoint.position;
         _liquidLine.gameObject.SetActive(true);
+        // The stream should stop at the target cup's rim, not at its origin (bottom);
+        // otherwise it visibly runs through the now-transparent cup body.
+        var rimWorldY = holder.transform.TransformPoint(0f, 3.86f, 0f).y;
         _liquidLine.transform.localScale =
-            _liquidLine.transform.localScale.WithY(sidePoint.transform.position.y - holder.transform.position.y);
+            _liquidLine.transform.localScale.WithY(Mathf.Max(0.05f, sidePoint.transform.position.y - rimWorldY));
         _liquidLine.color = thisLiquid.Renderer.color;
         _liquidLine.transform.rotation = Quaternion.identity;
         _audio.clip = _liquidTransferClip;

@@ -61,7 +61,7 @@ namespace Game
             var levelNo = LevelManager.Instance.Level.no;
             if (!ResourceManager.HasLevel(gameMode, levelNo + 1))
             {
-                SharedUIManager.PopUpPanel.ShowAsInfo("光已贯通！", "你已突破该光路的全部光障",
+                SharedUIManager.PopUpPanel.ShowAsInfo("茶已泡成！", "你已品完该茶席的全部茶序",
                     () =>
                     {
                         GameManager.LoadScene("MainMenu");

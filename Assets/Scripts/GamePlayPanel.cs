@@ -14,7 +14,7 @@ public class GamePlayPanel : ShowHidable
 
     private void Start()
     {
-        _lvlTxt.text = $"光阶 {LevelManager.Instance.Level.no}";
+        _lvlTxt.text = $"茶序 {LevelManager.Instance.Level.no}";
     }
 
     public void OnClickUndo()
@@ -35,11 +35,11 @@ public class GamePlayPanel : ShowHidable
     {
         if (!AdsManager.IsVideoAvailable())
         {
-            SharedUIManager.PopUpPanel.ShowAsInfo("光路中断","抱歉，暂无可用的光晶视频，请检查网络连接！");
+            SharedUIManager.PopUpPanel.ShowAsInfo("云路中断","抱歉，暂无可用的茶币视频，请检查网络连接！");
             return;
         }
 
-        SharedUIManager.PopUpPanel.ShowAsConfirmation("跃阶","观看视频跃过此光阶", success =>
+        SharedUIManager.PopUpPanel.ShowAsConfirmation("跃席","观看视频跃过此茶序", success =>
         {
             if(!success)
                 return;
@@ -57,7 +57,7 @@ public class GamePlayPanel : ShowHidable
 
     public void OnClickMenu()
     {
-        SharedUIManager.PopUpPanel.ShowAsConfirmation("熄光？","确定要结束循光之旅吗？", success =>
+        SharedUIManager.PopUpPanel.ShowAsConfirmation("收盏？","确定要结束这场温茶时光吗？", success =>
         {
             if(!success)
                 return;

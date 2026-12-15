@@ -373,7 +373,7 @@
         {
           "Type" : "Bool",
           "Key" : "Enable_Add_Random_Code",
-          "Value" : "True",
+          "Value" : "False",
           "Values" : null
         }
       ]
@@ -411,7 +411,7 @@
         {
           "Type" : "Bool",
           "Key" : "Enable_AntiTampering_Protection",
-          "Value" : "True",
+          "Value" : "False",
           "Values" : null
         }
       ]
