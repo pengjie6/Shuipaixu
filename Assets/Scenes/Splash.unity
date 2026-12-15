@@ -818,7 +818,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.992, b: 0.965, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -838,8 +838,8 @@ MonoBehaviour:
     m_VerticalOverflow: 0
     m_LineSpacing: 1
   m_Text: "\u6682\u4E0D"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
-  m_EffectDistance: {x: 1, y: -1}
+  m_EffectColor: {r: 0.02, g: 0.03, b: 0.04, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
   m_UseGraphicAlpha: 1
 --- !u!1 &789590419548942229
 GameObject:
@@ -929,7 +929,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.992, b: 0.965, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -949,8 +949,8 @@ MonoBehaviour:
     m_VerticalOverflow: 0
     m_LineSpacing: 1
   m_Text: "\u7A0D\u540E"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
-  m_EffectDistance: {x: 1, y: -1}
+  m_EffectColor: {r: 0.02, g: 0.03, b: 0.04, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
   m_UseGraphicAlpha: 1
 --- !u!224 &1073858846614459981
 RectTransform:
@@ -1118,7 +1118,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.992, b: 0.965, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -1137,9 +1137,9 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u613F\u610F\u70B9\u4E00\u9897\u661F\uFF0C\u4E3A\u6E29\u8336\u95F2\u8DA3\u6DFB\u9999\u5417\uFF1F\n\u53EA\u9700\u4E0D\u5230\u4E00\u5206\u949F\u3002\n\u611F\u8C22\u4F60\u7684\u54C1\u9274\uFF01"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
-  m_EffectDistance: {x: 1, y: -1}
+  m_Text: "\u613F\u610F\u70B9\u4E00\u9897\u661F\uFF0C\u4E3A\u653B\u575A\u6311\u6218\u52A9\u529B\u5417\uFF1F\n\u53EA\u9700\u4E0D\u5230\u4E00\u5206\u949F\u3002\n\u611F\u8C22\u4F60\u7684\u652F\u6301\uFF01"
+  m_EffectColor: {r: 0.02, g: 0.03, b: 0.04, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
   m_UseGraphicAlpha: 1
 
 --- !u!114 &1614975008464387626
@@ -1294,7 +1294,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.992, b: 0.965, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -1313,9 +1313,9 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u559C\u6B22\u8FD9\u6BB5\u6E29\u8336\u95F2\u8DA3\u5417\uFF1F"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
-  m_EffectDistance: {x: 1, y: -1}
+  m_Text: "\u559C\u6B22\u8FD9\u573A\u653B\u575A\u6311\u6218\u5417\uFF1F"
+  m_EffectColor: {r: 0.02, g: 0.03, b: 0.04, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
   m_UseGraphicAlpha: 1
 --- !u!222 &2336888305576285164
 CanvasRenderer:
@@ -1338,7 +1338,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.992, b: 0.965, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -1358,8 +1358,8 @@ MonoBehaviour:
     m_VerticalOverflow: 0
     m_LineSpacing: 1
   m_Text: "\u786E\u8BA4"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
-  m_EffectDistance: {x: 1, y: -1}
+  m_EffectColor: {r: 0.02, g: 0.03, b: 0.04, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
   m_UseGraphicAlpha: 1
 --- !u!224 &2489387142156783663
 RectTransform:
@@ -1552,7 +1552,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.992, b: 0.965, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -1571,9 +1571,9 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u70B9\u76CF\u7559\u9999"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
-  m_EffectDistance: {x: 1, y: -1}
+  m_Text: "\u70B9\u5173\u7559\u540D"
+  m_EffectColor: {r: 0.02, g: 0.03, b: 0.04, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
   m_UseGraphicAlpha: 1
 --- !u!224 &3579044884108115572
 RectTransform:
@@ -2438,7 +2438,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.992, b: 0.965, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -2457,9 +2457,9 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u613F\u610F\u70B9\u4E00\u9897\u661F\uFF0C\u4E3A\u6E29\u8336\u95F2\u8DA3\u6DFB\u9999\u5417\uFF1F\n\u53EA\u9700\u4E0D\u5230\u4E00\u5206\u949F\u3002\n\u611F\u8C22\u4F60\u7684\u54C1\u9274\uFF01"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
-  m_EffectDistance: {x: 1, y: -1}
+  m_Text: "\u613F\u610F\u70B9\u4E00\u9897\u661F\uFF0C\u4E3A\u653B\u575A\u6311\u6218\u52A9\u529B\u5417\uFF1F\n\u53EA\u9700\u4E0D\u5230\u4E00\u5206\u949F\u3002\n\u611F\u8C22\u4F60\u7684\u652F\u6301\uFF01"
+  m_EffectColor: {r: 0.02, g: 0.03, b: 0.04, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
   m_UseGraphicAlpha: 1
 
 --- !u!1 &7188066610488318693
@@ -2555,7 +2555,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.992, b: 0.965, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -2574,9 +2574,9 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u559C\u6B22\u8FD9\u6BB5\u6E29\u8336\u95F2\u8DA3\u5417\uFF1F"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
-  m_EffectDistance: {x: 1, y: -1}
+  m_Text: "\u559C\u6B22\u8FD9\u573A\u653B\u575A\u6311\u6218\u5417\uFF1F"
+  m_EffectColor: {r: 0.02, g: 0.03, b: 0.04, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
   m_UseGraphicAlpha: 1
 --- !u!114 &7717627701579985105
 MonoBehaviour:
