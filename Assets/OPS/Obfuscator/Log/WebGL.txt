@@ -5645,7 +5645,6 @@
 [Info][OPS.OBF][OnObfuscate_Assemblies] Process component Add Random Code
 [Warning][OPS.OBF][OnObfuscate_Assemblies] The random code generation got skipped by your settings!
 [Info][OPS.OBF][OnObfuscate_Assemblies] Process component Method ControlFlow
-[Warning][OPS.OBF][OnObfuscate_Assemblies] The method control flow obfuscation got skipped by your settings!
 [Info][OPS.OBF][OnObfuscate_Assemblies] Process component String - Obfuscation
 [Info][OPS.OBF][OnObfuscate_Assemblies] Process component Suppress ILDasm
 [Info][OPS.OBF][OnObfuscate_Assemblies] [Assembly-CSharp] Add SuppressIldasmAttribute...
@@ -5673,7 +5672,6 @@
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] Process component String - Obfuscation
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] Process component Suppress ILDasm
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] Process component Tampering - Protection
-[Warning][OPS.OBF][OnPostObfuscate_Assemblies] The tampering protection got skipped by your settings!
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] Process component Not Obfuscate Cause
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] [Assembly-CSharp] Skip add not obfuscated cause ...
 [Info][OPS.OBF][OnPostObfuscate_Assemblies] Process component Remove Obfuscator Attributes
