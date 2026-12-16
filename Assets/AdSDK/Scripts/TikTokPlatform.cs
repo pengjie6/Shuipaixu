@@ -20,6 +20,13 @@ public class TikTokPlatform : IAdPlatform
     /// </summary>
     public static bool EnableRemoteTracking = false;
 
+    /// <summary>
+    /// 开发者工具里没有真实激励视频（广告位未过审/无填充/mock 广告关闭 ended=false），
+    /// 为方便调试「看广告跳过本关」等流程，开发者工具环境下广告失败/提前关闭时按"看完"处理。
+    /// 真机上不受影响，仍严格按看完才发奖。
+    /// </summary>
+    public static bool SimulateRewardInDevtools = true;
+
     // 小游戏ID
     private readonly string miniAppid;
 
@@ -42,11 +49,22 @@ public class TikTokPlatform : IAdPlatform
 
     private TTSystemInfo systemInfo;
 
+    /// <summary>是否运行在抖音开发者工具（IDE）里</summary>
+    private readonly bool devtoolsEnv;
+
     public TikTokPlatform(string appId, string videoAdId, string interAdId)
     {
         this.miniAppid = appId ?? "";
         this.videoAdId = videoAdId;
         this.interAdId = interAdId;
+        try
+        {
+            this.devtoolsEnv = TT.GetSystemInfo()?.platform == "devtools";
+        }
+        catch (Exception)
+        {
+            this.devtoolsEnv = false;
+        }
         if (string.IsNullOrEmpty(this.miniAppid))
         {
             // AppID 只用于 ECPM/转化回传，广告本身按广告位 ID 播放，不影响收益流程。
@@ -242,9 +260,7 @@ public class TikTokPlatform : IAdPlatform
         if (rewardedVideoAd == null)
         {
             // 创建失败必须恢复暂停，否则游戏会一直卡在 timeScale=0
-            var fail = onRewardFail;
-            this.RestoreTimeScale();
-            fail?.Invoke("激励视频创建失败");
+            this.FailOrSimulate("激励视频创建失败");
             return;
         }
 
@@ -255,9 +271,7 @@ public class TikTokPlatform : IAdPlatform
         catch (Exception e)
         {
             Debug.LogError($"[抖音广告] 展示激励视频异常：{e.Message}");
-            var fail = onRewardFail;
-            this.RestoreTimeScale();
-            fail?.Invoke("激励视频展示失败");
+            this.FailOrSimulate("激励视频展示失败");
         }
     }
 
@@ -268,25 +282,43 @@ public class TikTokPlatform : IAdPlatform
         Time.timeScale = prevTimeScale <= 0f ? 1f : prevTimeScale;
     }
 
+    /// <summary>
+    /// 激励视频失败路径的统一出口：开发者工具环境按「看完」发奖方便调试，真机走失败回调。
+    /// </summary>
+    private void FailOrSimulate(string reason)
+    {
+        var success = onRewardSuccess;
+        var fail = onRewardFail;
+        this.RestoreTimeScale();
+        if (this.devtoolsEnv && SimulateRewardInDevtools)
+        {
+            Debug.Log($"[广告] 开发者工具环境（{reason}），模拟看完广告直接发放奖励");
+            success?.Invoke();
+        }
+        else
+        {
+            fail?.Invoke(reason);
+        }
+    }
+
     private void CreateRewardedVideoAd()
     {
         rewardedVideoAd = TT.CreateRewardedVideoAd(new CreateRewardedVideoAdParam() { AdUnitId = videoAdId });
         rewardedVideoAd.OnClose += (ended, count) =>
         {
-            
+
             Debug.Log($"是否看完广告:{ended} 次数:{count}");
-            var success = onRewardSuccess;
-            var fail = onRewardFail;
-            this.RestoreTimeScale();
             if (ended)
             {
+                var success = onRewardSuccess;
+                this.RestoreTimeScale();
                 success?.Invoke();
                 this.SendGameAddiction();
             }
             else
             {
                 Debug.Log("广告未看完，不发放奖励");
-                fail?.Invoke("广告未看完");
+                this.FailOrSimulate("广告未看完");
             }
 
             // 关闭广告后,创建新的实例（失败也不影响下次点击，下次会自动重建）
@@ -297,10 +329,8 @@ public class TikTokPlatform : IAdPlatform
         rewardedVideoAd.OnError += (errorCode, errorMessage) =>
         {
             this.DelRewardedVideoAd();
-            var fail = onRewardFail;
-            this.RestoreTimeScale();
             Debug.LogError($"激励视频错误 errorCode: {errorCode}, message: {errorMessage}");
-            fail?.Invoke(string.IsNullOrEmpty(errorMessage) ? $"广告加载失败（{errorCode}）" : errorMessage);
+            this.FailOrSimulate(string.IsNullOrEmpty(errorMessage) ? $"广告加载失败（{errorCode}）" : errorMessage);
             // 不在这里重建实例，避免广告位无效时反复创建；下次点击时 needRecreate 会自动重建
         };
     }

@@ -1,0 +1,11 @@
+{
+  "appid": "tt105966e48e28de8307",
+  "projectname": "循光冲破阻隔",
+
+   "packOptions": {
+    "ignore": [
+      { "type": "folder", "value": "native" },
+      { "type": "folder", "value": "__MACOSX" }
+    ]
+  }
+}

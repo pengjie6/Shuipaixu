@@ -52,15 +52,15 @@ MonoBehaviour:
   NativeWhiteListRegex:
   - com.bytedance.starksdk
   - _Backup~
-  _appId: tt1ede686380a0448002
+  _appId: tt105966e48e28de8307
   version: 
   autoVersion: 0
-  _webglPackagePath: 
+  _webglPackagePath: "D:\\unitystudy\\project\\Unity2020_\u6C34\u6392\u5E8F_LiquidSortPuzzle\\tt-minigame\\tt-minigame"
   _orientation: 0
   _iOSPerformancePlus: 0
   _menuButtonStyle: 0
   _publishType: 0
   publishDesc: 
-  idePath: 
+  idePath: "D:/Tiktok_Developer/@bytedminiprogram-ide/\u6296\u97F3\u5F00\u53D1\u8005\u5DE5\u5177.exe"
   isConvert: 0
   isOldBuildFormat: 0

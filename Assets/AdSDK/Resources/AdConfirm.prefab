@@ -435,7 +435,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u6DFB\u52A0\u5149\u6676"
+  m_Text: "\u8DF3\u8FC7\u5149\u9636"
   m_EffectColor: {r: 0, g: 0.34, b: 0.48, a: 0.85}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
@@ -1134,7 +1134,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u770B\u5E7F\u544A\u9886\u5149\u6676"
+  m_Text: "\u770B\u5E7F\u544A\u8DF3\u8FC7\u672C\u5173"
   m_EffectColor: {r: 0, g: 0.34, b: 0.48, a: 0.85}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1

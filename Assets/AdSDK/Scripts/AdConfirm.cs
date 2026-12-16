@@ -1,4 +1,5 @@
 using System;
+using Game;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -65,7 +66,8 @@ public class AdConfirm : MonoBehaviour
     void OnConfirm()
     {
 #if UNITY_EDITOR
-        onCompleted?.Invoke();
+        // 场景内直接摆放的实例没有外部回调，默认执行「看广告跳过本关」
+        (onCompleted ?? DefaultSkipLevel)?.Invoke();
         this.OnClose();
 #else
         if (AdManager.Instance == null)
@@ -78,10 +80,24 @@ public class AdConfirm : MonoBehaviour
 #endif
     }
 
+    /// <summary>
+    /// 默认奖励行为：与 GamePlayPanel.OnClickSkip 的成功分支一致——标记本关已完成并进入下一关。
+    /// </summary>
+    private void DefaultSkipLevel()
+    {
+        if (LevelManager.Instance == null)
+        {
+            Debug.LogWarning("[广告] 场景里没有 LevelManager，跳过本关无效");
+            return;
+        }
+        ResourceManager.CompleteLevel(LevelManager.Instance.GameMode, LevelManager.Instance.Level.no);
+        UIManager.Instance.LoadNextLevel();
+    }
+
     private void OnAdWatched()
     {
         Debug.Log("广告观看完成");
-        onCompleted?.Invoke();
+        (onCompleted ?? DefaultSkipLevel)?.Invoke();
         OnClose();
     }
 
