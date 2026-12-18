@@ -598,7 +598,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u6536\u76CF"
+  m_Text: "\u6536\u6676"
   m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
@@ -880,7 +880,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u5206\u8336\u5165\u76CF"
+  m_Text: "\u5206\u6676\u5165\u67F1"
   m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
@@ -1052,7 +1052,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u8336\u76CF"
+  m_Text: "\u7396\u6676"
   m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
@@ -1132,7 +1132,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u70F9\u8336"
+  m_Text: "\u7194\u6676"
   m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1

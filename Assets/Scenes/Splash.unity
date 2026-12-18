@@ -1207,7 +1207,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u613F\u610F\u70B9\u4E00\u9897\u661F\uFF0C\u4E3A\u6E29\u8336\u95F2\u8DA3\u6DFB\u9999\u5417\uFF1F\n\u53EA\u9700\u4E0D\u5230\u4E00\u5206\u949F\u3002\n\u611F\u8C22\u4F60\u7684\u54C1\u9274\uFF01"
+  m_Text: "\u613F\u610F\u70B9\u4E00\u9897\u661F\uFF0C\u4E3A\u661F\u6676\u6D3E\u5BF9\u6DFB\u8F89\u5417\uFF1F\n\u53EA\u9700\u4E0D\u5230\u4E00\u5206\u949F\u3002\n\u611F\u8C22\u4F60\u7684\u54C1\u9274\uFF01"
 --- !u!114 &1614975008464387626
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1385,7 +1385,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u559C\u6B22\u8FD9\u6BB5\u6E29\u8336\u95F2\u8DA3\u5417\uFF1F"
+  m_Text: "\u559C\u6B22\u8FD9\u573A\u661F\u6676\u6D3E\u5BF9\u5417\uFF1F"
 --- !u!222 &2336888305576285164
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1642,7 +1642,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u70B9\u76CF\u7559\u9999"
+  m_Text: "\u70B9\u6676\u7559\u8F89"
 --- !u!224 &3579044884108115572
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2551,7 +2551,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u613F\u610F\u70B9\u4E00\u9897\u661F\uFF0C\u4E3A\u6E29\u8336\u95F2\u8DA3\u6DFB\u9999\u5417\uFF1F\n\u53EA\u9700\u4E0D\u5230\u4E00\u5206\u949F\u3002\n\u611F\u8C22\u4F60\u7684\u54C1\u9274\uFF01"
+  m_Text: "\u613F\u610F\u70B9\u4E00\u9897\u661F\uFF0C\u4E3A\u661F\u6676\u6D3E\u5BF9\u6DFB\u8F89\u5417\uFF1F\n\u53EA\u9700\u4E0D\u5230\u4E00\u5206\u949F\u3002\n\u611F\u8C22\u4F60\u7684\u54C1\u9274\uFF01"
 --- !u!1 &7188066610488318693
 GameObject:
   m_ObjectHideFlags: 0
@@ -2667,7 +2667,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u559C\u6B22\u8FD9\u6BB5\u6E29\u8336\u95F2\u8DA3\u5417\uFF1F"
+  m_Text: "\u559C\u6B22\u8FD9\u573A\u661F\u6676\u6D3E\u5BF9\u5417\uFF1F"
 --- !u!114 &7717627701579985105
 MonoBehaviour:
   m_ObjectHideFlags: 0

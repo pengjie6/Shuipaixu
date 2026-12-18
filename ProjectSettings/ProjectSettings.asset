@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: SourceCodeKing
-  productName: "\u6E29\u8336\u95F2\u770B\u6D41\u4E91"
+  productName: "\u661F\u6676\u788E\u7247\u6D3E\u5BF9"
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
