@@ -39,7 +39,7 @@ public class GamePlayPanel : ShowHidable
             return;
         }
 
-        SharedUIManager.PopUpPanel.ShowAsConfirmation("跃席","观看视频跃过此茶序", success =>
+        SharedUIManager.PopUpPanel.ShowAsVideoAdConfirmation("跃席","观看视频跃过此茶序", success =>
         {
             if(!success)
                 return;
