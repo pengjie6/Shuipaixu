@@ -9,6 +9,7 @@ public class PopUpPanel : ShowHidable
     [SerializeField] private Text _titleTxt;
     [SerializeField] private Text _messageTxt;
     [SerializeField] private List<Button> _buttons = new List<Button>();
+    [SerializeField] private GameObject _adIcon;
     private ViewModel _mViewModel;
 
     public ViewModel MViewModel
@@ -33,6 +34,13 @@ public class PopUpPanel : ShowHidable
                     _buttons[i].GetComponentInChildren<Text>().text = value.Buttons[i].Title;
                 }
             }
+
+            var isAd = (value.Title ?? string.Empty).Contains("视频")
+                       || (value.Title ?? string.Empty).Contains("广告")
+                       || (value.Message ?? string.Empty).Contains("视频")
+                       || (value.Message ?? string.Empty).Contains("广告");
+            if (_adIcon != null)
+                _adIcon.SetActive(isAd);
 
             _mViewModel = value;
         }

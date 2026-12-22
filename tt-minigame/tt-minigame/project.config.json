@@ -1,11 +1,1 @@
-{
-  "appid": "tt18176eaa8666013707",
-  "projectname": "温茶闲看流云",
-
-   "packOptions": {
-    "ignore": [
-      { "type": "folder", "value": "native" },
-      { "type": "folder", "value": "__MACOSX" }
-    ]
-  }
-}
+{"appid":"ttf00086bd6f0245af02","projectname":"星晶碎片派对","packOptions":{"ignore":[{"type":"folder","value":"native"},{"type":"folder","value":"__MACOSX"}]}}

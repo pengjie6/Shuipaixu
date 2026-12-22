@@ -52,7 +52,7 @@ MonoBehaviour:
   NativeWhiteListRegex:
   - com.bytedance.starksdk
   - _Backup~
-  _appId: tt18176eaa8666013707
+  _appId: ttf00086bd6f0245af02
   version: 
   autoVersion: 0
   _webglPackagePath: "D:\\unitystudy\\project\\Unity2020_\u6C34\u6392\u5E8F_LiquidSortPuzzle\\tt-minigame\\tt-minigame"
