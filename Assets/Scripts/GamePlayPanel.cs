@@ -14,7 +14,7 @@ public class GamePlayPanel : ShowHidable
 
     private void Start()
     {
-        _lvlTxt.text = $"茶序 {LevelManager.Instance.Level.no}";
+        _lvlTxt.text = $"竹序 {LevelManager.Instance.Level.no}";
     }
 
     public void OnClickUndo()
@@ -35,11 +35,11 @@ public class GamePlayPanel : ShowHidable
     {
         if (!AdsManager.IsVideoAvailable())
         {
-            SharedUIManager.PopUpPanel.ShowAsInfo("云路中断","抱歉，暂无可用的茶币视频，请检查网络连接！");
+            SharedUIManager.PopUpPanel.ShowAsInfo("竹径中断","抱歉，暂无可用的竹币视频，请检查网络连接！");
             return;
         }
 
-        SharedUIManager.PopUpPanel.ShowAsVideoAdConfirmation("跃席","观看视频跃过此茶序", success =>
+        SharedUIManager.PopUpPanel.ShowAsVideoAdConfirmation("越序","观看视频跃过此竹序", success =>
         {
             if(!success)
                 return;
@@ -57,7 +57,7 @@ public class GamePlayPanel : ShowHidable
 
     public void OnClickMenu()
     {
-        SharedUIManager.PopUpPanel.ShowAsConfirmation("收盏？","确定要结束这场温茶时光吗？", success =>
+        SharedUIManager.PopUpPanel.ShowAsConfirmation("收竹？","确定要结束这场竹下清宁吗？", success =>
         {
             if(!success)
                 return;

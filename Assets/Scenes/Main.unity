@@ -194,8 +194,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u8336\u5E8F 12"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_Text: "\u7AF9\u5E8F 12"
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!222 &4981005
@@ -277,8 +277,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u8336\u5E8F 10"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_Text: "\u7AF9\u5E8F 10"
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!222 &13320803
@@ -505,7 +505,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4b55cb2df6c16834786823b918fe5b7f, type: 3}
-    m_FontSize: 45
+    m_FontSize: 49
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 10
@@ -516,8 +516,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u4E91\u7554\u8336\u8F69"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_Text: "\u7AF9\u5F71\u6E05\u8F69"
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!222 &176694519
@@ -599,8 +599,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u4E00\u6CE1\u529F\u6210"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_Text: "\u4E00\u9732\u529F\u6210"
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!222 &217855398
@@ -671,7 +671,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4b55cb2df6c16834786823b918fe5b7f, type: 3}
-    m_FontSize: 45
+    m_FontSize: 49
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 10
@@ -682,8 +682,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u518D\u7EED\u4E00\u76CF"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_Text: "\u518D\u7EED\u4E00\u5E8F"
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!222 &256269320
@@ -1241,7 +1241,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.34509805, g: 0.6901961, b: 0.38039216, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1863,8 +1863,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u70B9\u51FB\u7EED\u76CF\uFF01"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_Text: "\u70B9\u51FB\u7EED\u5E8F\uFF01"
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!222 &934668494
@@ -2068,8 +2068,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u8336\u9999\u56DB\u6EA2\uFF01"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_Text: "\u7AF9\u97F5\u60A0\u7136\uFF01"
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!222 &1061337778
@@ -2124,7 +2124,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31a5a2a42779456bb7f5064eae0ac05b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _minXDistanceBetweenHolders: 2.1
+  _minXDistanceBetweenHolders: 2.45
   _camera: {fileID: 519420031}
   _holderPrefab: {fileID: 7993208533526805398, guid: defb59f514a22be42bae81b2806102d0,
     type: 3}
@@ -2200,8 +2200,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u5DF2\u659F\u6EE1\uFF01"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_Text: "\u5DF2\u5F52\u4F4D\uFF01"
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!222 &1209911627
@@ -2309,7 +2309,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.09518514, g: 0.82382506, b: 0.8773585, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

@@ -67,7 +67,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4b55cb2df6c16834786823b918fe5b7f, type: 3}
-    m_FontSize: 40
+    m_FontSize: 44
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 4
@@ -79,7 +79,7 @@ MonoBehaviour:
     m_VerticalOverflow: 0
     m_LineSpacing: 1
   m_Text: "\u00D7100"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!1 &1675819757908675959
@@ -497,7 +497,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4b55cb2df6c16834786823b918fe5b7f, type: 3}
-    m_FontSize: 30
+    m_FontSize: 36
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 3
@@ -508,8 +508,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u8FDB\u5165\u4E91\u7554\u8336\u680F"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_Text: "\u8FDB\u5165\u7AF9\u5F71\u4E13\u680F"
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!114 &397130271281884968
@@ -816,7 +816,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 4b55cb2df6c16834786823b918fe5b7f, type: 3}
-    m_FontSize: 24
+    m_FontSize: 30
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 2
@@ -827,8 +827,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u6E29\u8336\u770B\u4E91\u5BA2"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_Text: "\u7AF9\u4E0B\u542C\u98CE\u5BA2"
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!1 &6643992202257799578

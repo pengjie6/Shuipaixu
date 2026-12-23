@@ -79,7 +79,7 @@ MonoBehaviour:
     m_VerticalOverflow: 0
     m_LineSpacing: 1
   m_Text: "\u00D7100"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!1 &1675819757908675959
@@ -507,8 +507,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u8FDB\u5165\u4E91\u7554\u8336\u680F"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_Text: "\u8FDB\u5165\u7AF9\u5F71\u4E13\u680F"
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!1 &4585669615024844818
@@ -813,8 +813,8 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u6D41\u4E91\u8336\u4E8B\u8BB0"
-  m_EffectColor: {r: 0.30, g: 0.19, b: 0.10, a: 1}
+  m_Text: "\u7AF9\u4E0B\u6E05\u5B81\u8BB0"
+  m_EffectColor: {r: 0.05, g: 0.14, b: 0.11, a: 1}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
 --- !u!1 &6643992202257799578
